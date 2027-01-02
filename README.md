@@ -57,3 +57,15 @@ All tables are derived purely from public historical race results (`2016-09-03` 
 ## Public Mirror
 
 - **Kaggle Dataset (CC BY 4.0)**: https://www.kaggle.com/datasets/rongweiliang/hong-kong-horse-racing-10-season-track-and-draw-bias
+
+---
+
+## Live Remote HTTP MCP, OpenAPI 3.1 & 10-Season History / Pre-Race CSV API
+
+Connect Claude, Cursor, Python scripts, or quantitative research agents directly to the live **PaceQuant Hong Kong** statistical research & 10.3-season fast-lookup API:
+
+- **Developer & Pro API Portal (`HK$680` Quant Pro · `HK$1,280` Creator · `HK$2,280` Agent Team Pro — 100% one-time 30d passes, zero auto-renew)**: [https://pacequant.com/hk/developers](https://pacequant.com/hk/developers)
+- **Global Multi-Market API (`$0` Sandbox · `US$99` Developer 100K · `US$299` Agent Team Pro 300K)**: [https://pacequant.com/developers](https://pacequant.com/developers)
+- **Remote Streamable-HTTP MCP Server** (keyless `get_scoreboard_benchmark` & `get_free_showcase_race`; Bearer `get_live_fair_odds`): `POST https://pacequant.com/hk/api/mcp`
+- **OpenAPI 3.1 Schema**: [https://pacequant.com/hk/api/v1/openapi.json](https://pacequant.com/hk/api/v1/openapi.json)
+- **Public SHA-256 Flat-Stake & CLV Scoreboard**: [https://pacequant.com/hk/scoreboard](https://pacequant.com/hk/scoreboard)
